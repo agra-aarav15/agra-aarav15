@@ -11,7 +11,7 @@
 </a>
 
 ![Prayagraj](https://img.shields.io/badge/📍_Prayagraj,_India-0B0F19?style=for-the-badge&labelColor=FF6A00)
-[![Portfolio](https://img.shields.io/badge/🌐_agra--aarav15.github.io-0B0F19?style=for-the-badge&labelColor=6366F1)](https://agra-aarav15.github.io)
+[![Portfolio](https://img.shields.io/badge/🌐_aarav.runs--on.dev-0B0F19?style=for-the-badge&labelColor=6366F1)](https://aarav.runs-on.dev)
 ![Status](https://img.shields.io/badge/status-building_in_public-0B0F19?style=for-the-badge&labelColor=22C55E)
 
 </div>
@@ -102,7 +102,7 @@ A WhatsApp AI sales rep that answers leads in seconds, scores them 0-100 and fla
 
 [![Instagram](https://img.shields.io/badge/Instagram-agrawalaarav__1-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/agrawalaarav_1/)
 [![X](https://img.shields.io/badge/X-@aarav__4261-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aarav_4261)
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit-6366F1?style=for-the-badge&logo=githubpages&logoColor=white)](https://agra-aarav15.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aarav.runs-on.dev)
 
 <br />
 
