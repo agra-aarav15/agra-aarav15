@@ -6,7 +6,7 @@ Developer and web designer in Prayagraj, India. I build AI tools for video, desk
 
 ### [MittiMotion](https://github.com/agra-aarav15/mittimotion)
 Browser video editor with a Filmora-style timeline. Gemini can edit a video from a prompt; without an API key it falls back to manual editing and built-in styles. All client-side.
-`JavaScript` `Electron` `FFmpeg`
+`TypeScript` · Windows / Linux / Android · `AGPL-3.0`
 
 ### [MittiCloud](https://github.com/agra-aarav15/mitticloud)
 Turns an old Android phone into a personal cloud: drive, photo backup with dedupe, website hosting, background agent, health checks and a test suite.
@@ -22,7 +22,7 @@ Persistent AI teammates with an evolving agent brain, working across desktop and
 
 ## Currently building
 
-MittiMotion's timeline and ClipBlitz's scoring pass.
+MittiMotion's brand and motion system.
 
 ## Stack
 
