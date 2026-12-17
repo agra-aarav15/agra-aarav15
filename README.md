@@ -10,7 +10,7 @@ Browser video editor with a Filmora-style timeline. Gemini can edit a video from
 
 ### [MittiCloud](https://github.com/agra-aarav15/mitticloud)
 Turns an old Android phone into a personal cloud: drive, photo backup with dedupe, website hosting, background agent, health checks and a test suite.
-`Python` `Android` `Self-hosted`
+`JavaScript` `Android` `Self-hosted`
 
 ### [ClipBlitz](https://github.com/agra-aarav15/clipblitz-ai-shorts)
 Self-hosted short-clip studio. One long video in, vertical captioned clips out, each with a score. Runs locally.
@@ -22,11 +22,11 @@ Persistent AI teammates with an evolving agent brain, working across desktop and
 
 ### [MittiGrid](https://github.com/agra-aarav15/mittigrid)
 Pools the CPUs of every device on your LAN or Tailscale into one local grid.
-`Python` `Networking` `Self-hosted` `AGPL-3.0`
+`JavaScript` `Networking` `Self-hosted` `AGPL-3.0`
 
 ### [AeroLink](https://github.com/agra-aarav15/Aerolink)
 ESP32 firmware that turns a cheap board into a Wi-Fi range extender with a web dashboard.
-`C++` `ESP32` `Embedded`
+`C` `ESP32` `Embedded`
 
 ## Currently building
 
