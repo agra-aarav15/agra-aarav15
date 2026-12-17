@@ -20,6 +20,14 @@ Self-hosted short-clip studio. One long video in, vertical captioned clips out, 
 Persistent AI teammates with an evolving agent brain, working across desktop and chat platforms.
 `TypeScript` `Electron` `Expo`
 
+### [MittiGrid](https://github.com/agra-aarav15/mittigrid)
+Pools the CPUs of every device on your LAN or Tailscale into one local grid.
+`Python` `Networking` `Self-hosted` `AGPL-3.0`
+
+### [AeroLink](https://github.com/agra-aarav15/Aerolink)
+ESP32 firmware that turns a cheap board into a Wi-Fi range extender with a web dashboard.
+`C++` `ESP32` `Embedded`
+
 ## Currently building
 
 MittiMotion's brand and motion system.
