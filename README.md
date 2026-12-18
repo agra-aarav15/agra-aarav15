@@ -4,6 +4,8 @@ Developer and web designer in Prayagraj, India. I build AI tools for video, desk
 
 Open to paid freelance work — email [aarya121411@gmail.com](mailto:aarya121411@gmail.com) or visit [aarav.runs-on.dev](https://aarav.runs-on.dev).
 
+Landing pages, Python automations, ESP32 builds.
+
 ## Projects
 
 ### [MittiMotion](https://github.com/agra-aarav15/mittimotion)
